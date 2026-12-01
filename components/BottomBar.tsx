@@ -4,7 +4,7 @@ import { MdOutlineEmail } from "react-icons/md";
 
 export default function Navbar() {
   return (
-    <Center>
+    <Center as="footer" flexDirection="column" pb={4}>
       <Flex h="70px" my={3}>
         <Box fontSize="3rem" fontWeight={"bold"} color="#16CBFB">
           <chakra.a
@@ -39,6 +39,16 @@ export default function Navbar() {
           </chakra.a>
         </Box>
       </Flex>
+      <chakra.a
+        href="https://www.h2t.club"
+        target="_blank"
+        rel="noopener"
+        fontSize="sm"
+        textDecoration="underline"
+        _hover={{ color: "orange.400" }}
+      >
+        Initiative h2t.club
+      </chakra.a>
     </Center>
   );
 }
