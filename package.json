@@ -1,6 +1,9 @@
 {
     "name": "reves-website",
     "version": "0.2.0",
+    "description": "Site de Reve.s, où la fête rencontre l'engagement social",
+    "homepage": "https://reve-s.net",
+    "repository": "github:AlexisAnzieu/reves-website",
     "private": true,
     "scripts": {
         "dev": "next dev",
